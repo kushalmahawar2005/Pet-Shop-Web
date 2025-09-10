@@ -1,4 +1,13 @@
+import React, { useState } from 'react';
 export default function Header() {
+    const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+    const navLinks = [
+        { name: 'Our Product', dropdown: true },
+        { name: 'Sale & Offer', dropdown: true },
+        { name: 'Our Universe', dropdown: true },
+        { name: 'Design', dropdown: true },
+    ];
     return (
         <div>
             <nav className=" px-6 py-3">
@@ -51,6 +60,19 @@ export default function Header() {
 
                 <img src="img-1.png" alt="img-1" className="mt-12"/>
             </div>
-        </div>
+            {/* {isMenuOpen && (
+                 <div className="lg:hidden bg-white text-center py-4 shadow-lg">
+                    {navLinks.map((link) => (
+                        <a key={link.name} href="#" className="block py-2 px-4 text-lg hover:bg-green-50">
+                            {link.name}
+                        </a>
+                    ))}
+                    <button className="bg-green-500 text-white font-bold py-3 px-6 rounded-full mt-4 hover:bg-green-600">
+                        Book Now
+                    </button>
+                </div>
+            )}  */}
+        </div> 
+        
     )      
 }
